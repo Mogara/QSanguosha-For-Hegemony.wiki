@@ -12,7 +12,7 @@ This style is developed by Qt. Since our project is based on Qt, we follow the Q
 * Avoid short or meaningless names (e.g. “a”, “rbarr”, “nughdeget”)
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
 * Wait when declaring a variable until it is needed
- ```c++
+```c++
     // Wrong
     int a, b;
     char *c, *d;
@@ -22,7 +22,7 @@ This style is developed by Qt. Since our project is based on Qt, we follow the Q
     int width;
     char *nameOfThis;
     char *nameOfThat;
- ```
+```
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter
 * Avoid abbreviations
 ```c++
