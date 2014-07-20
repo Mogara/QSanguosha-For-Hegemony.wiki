@@ -170,6 +170,7 @@ Use curly braces only when the body of a conditional statement contains more tha
 
     // Correct
     while (a) {}
+```
 
 ## Parentheses
 * Use parentheses to group expressions:
