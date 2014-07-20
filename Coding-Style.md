@@ -237,7 +237,4 @@ Use curly braces only when the body of a conditional statement contains more tha
         + otherLongExpression
         + otherOtherLongExpression) {
     }
-
-## General exception
-   * When strictly following a rule makes your code look bad, feel free to break it
-
+```
