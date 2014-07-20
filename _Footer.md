@@ -1,1 +1,1 @@
-Copyright©2013-2014 QSanguosha-Rara   All rights reservered.
+Copyright©2013-2014 QSanguosha-Rara   All rights reserved.
