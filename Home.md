@@ -10,7 +10,7 @@ QSanguosha-For-Hegemony中文全称为太阳神三国杀·国战，是太阳神�
 QSanguosha-Rara是qsanguosha.org旗下最大的具备独立开发能力的综合性团队，团队由Rara与Fsu0413于2013年9月创建，团队成员大部分为技术人员。2013年10月开始参与设计国战项目，11月正式接手开发。
 
 ## 团队求贤
-1. 有移动应用开发经验的人员(iOS, Andriod, WindowsPhone均可)
+1. 有移动应用开发经验的人员(iOS, Android, WindowsPhone，Windows RT均可)
 2. wiki维护者，要求勤劳，表达能力强，且对太阳神三国杀有一定了解
 3. 精通Qt图形库，能利用Qt开发出绚丽UI的人员
 4. 对服务器的运营、数据库的运用有一定了解的人员
