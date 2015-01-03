@@ -40,7 +40,7 @@ This style is developed by Qt. Since our project is based on Qt, we follow the Q
 ## Whitespace
 * Use blank lines to group statements together where suited
 * Always use only one blank line
-* Always use a single space after a keyword and before a curly brace:
+* Always use a single space after a keyword (including non-standard keywords such as foreach) and before a curly brace:
 ```c++
     // Wrong
     if(foo){
@@ -48,6 +48,14 @@ This style is developed by Qt. Since our project is based on Qt, we follow the Q
 
     // Correct
     if (foo) {
+    }
+
+    // Wrong
+    foreach(const ServerPlayer *p, room->getAlivePlayers()){
+    }
+
+    // Correct
+    foreach (const ServerPlayer *p, room->getAlivePlayers()) {
     }
 ```
 * For pointers or references, always use a single space between the type and '*' or '&', but no space between the '*' or '&' and the variable name:
